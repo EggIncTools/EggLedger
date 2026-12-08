@@ -111,6 +111,32 @@
 
 .cdz-body ::deep .cdz-editor {
     min-height: 100%;
+    grid-template-columns: 9.5rem minmax(0, 1fr) 18rem;
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 1rem;
+}
+
+.cdz-body ::deep .canvas-palette {
+    grid-column: 1;
+    grid-row: 1 / 3;
+}
+
+.cdz-body ::deep .canvas-stage {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.cdz-body ::deep .canvas-inspector {
+    grid-column: 3;
+    grid-row: 1 / 3;
+    align-self: start;
+    background: var(--color-panel0);
+}
+
+.cdz-body ::deep .canvas-preview {
+    grid-column: 2;
+    grid-row: 2;
+    align-content: start;
 }
 
 .cdz-placeholder {
@@ -142,10 +168,14 @@
 .cdz-prev {
     max-width: 100%;
     min-width: 0;
+    padding: 0.375rem 0.125rem;
+    border-radius: 0.375rem;
+    background: var(--color-ledger-panel-muted);
 }
 
 .cdz-prev-list {
-    width: 100%;
+    width: 38rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
 .cdz-prev-day {
@@ -179,5 +209,27 @@
 
     .cdz-body {
         padding: 0.75rem;
+    }
+
+    .cdz-body ::deep .cdz-editor {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+    }
+
+    .cdz-body ::deep .canvas-palette,
+    .cdz-body ::deep .canvas-stage,
+    .cdz-body ::deep .canvas-inspector,
+    .cdz-body ::deep .canvas-preview {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .cdz-body ::deep .canvas-palette {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .cdz-prev-list {
+        width: 100%;
     }
 }

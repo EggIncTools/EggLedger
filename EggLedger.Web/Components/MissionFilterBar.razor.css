@@ -1,4 +1,4 @@
-.fbar {
+.mission-filter-bar {
     max-height: 15rem;
     overflow-y: auto;
     --filter-row-gap: 0.5rem;
@@ -39,73 +39,73 @@
     --filter-is-color: var(--color-muted);
 }
 
-.fbar-fill {
+.mission-filter-bar-fill {
     flex: 1;
     min-height: 0;
     max-height: none;
 }
 
-.fbar ::deep .fb {
+.mission-filter-bar ::deep .fb {
     overflow: hidden;
 }
 
 @media (min-width: 48rem) {
-    .fbar ::deep .fb {
+    .mission-filter-bar ::deep .fb {
         container-type: normal;
     }
 
-    .fbar ::deep .fb-row {
+    .mission-filter-bar ::deep .fb-row {
         flex-wrap: nowrap;
     }
 
-    .fbar ::deep .fb-row > * {
+    .mission-filter-bar ::deep .fb-row > * {
         flex: 0 0 auto;
         min-width: auto;
     }
 
-    .fbar ::deep .fb-row > .fb-field,
-    .fbar ::deep .fb-row > .fb-op,
-    .fbar ::deep .fb-row > .fb-value {
+    .mission-filter-bar ::deep .fb-row > .fb-field,
+    .mission-filter-bar ::deep .fb-row > .fb-op,
+    .mission-filter-bar ::deep .fb-row > .fb-value {
         flex-basis: auto;
     }
 
-    .fbar ::deep .fb-row .fb-select {
+    .mission-filter-bar ::deep .fb-row .fb-select {
         field-sizing: content;
         width: auto;
         min-width: 4.5rem;
     }
 
-    .fbar ::deep .fb-row > .fb-value > * {
+    .mission-filter-bar ::deep .fb-row > .fb-value > * {
         width: auto;
     }
 
-    .fbar ::deep .fb-row > .fb-value .filter-select {
+    .mission-filter-bar ::deep .fb-row > .fb-value .filter-select {
         field-sizing: content;
         flex: 0 0 auto;
         width: auto;
         min-width: 8rem;
     }
 
-    .fbar ::deep .fb-row:not(:has(.fb-op)):not(:has(.fb-remove)) .fb-field {
+    .mission-filter-bar ::deep .fb-row:not(:has(.fb-op)):not(:has(.fb-remove)) .fb-field {
         flex: 1 0 auto;
     }
 
-    .fbar ::deep .fb-row:not(:has(.fb-op)):not(:has(.fb-remove)) .fb-field .fb-select {
+    .mission-filter-bar ::deep .fb-row:not(:has(.fb-op)):not(:has(.fb-remove)) .fb-field .fb-select {
         field-sizing: fixed;
         width: 100%;
     }
 }
 
-.fbar ::deep .fb-footer {
-    display: block;
+.mission-filter-bar-actions {
+    padding-top: 0.25rem;
 }
 
-.fbar-rule {
+.mission-filter-bar-rule {
     margin-top: 1rem;
     width: 100%;
 }
 
-.fbar-apply {
+.mission-filter-bar-apply {
     width: 100%;
     box-sizing: border-box;
     margin-top: 0.5rem;
@@ -122,12 +122,12 @@
     transition: background-color var(--motion-fast) var(--ease-standard), border-color var(--motion-fast) var(--ease-standard);
 }
 
-.fbar-apply:hover:not(:disabled) {
+.mission-filter-bar-apply:hover:not(:disabled) {
     background-color: var(--color-ledger-primary);
     border-color: var(--color-ledger-primary);
 }
 
-.fbar-apply:disabled {
+.mission-filter-bar-apply:disabled {
     opacity: 0.4;
     cursor: not-allowed;
 }
@@ -146,7 +146,7 @@
     height: 1rem;
 }
 
-.fbar-result {
+.mission-filter-bar-result {
     margin-top: 0.5rem;
 }
 
@@ -185,7 +185,7 @@
     font-weight: 500;
 }
 
-.fbar-advanced {
+.mission-filter-bar-advanced {
     display: flex;
     align-items: center;
     gap: 0.375rem;

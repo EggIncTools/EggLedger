@@ -2,30 +2,31 @@
 @inject IndexedDbSettings Settings
 @inject FilterState Filters
 
-<div class="fbar @(FillHeight ? "fbar-fill" : "")">
+<div class="mission-filter-bar @(FillHeight ? "mission-filter-bar-fill" : "")">
     <FilterBuilder Fields="_fields"
                    Draft="_draft"
                    OpsFor="OpsFor"
                    OptionsFor="OptionsFor"
                    OptionsVersion="_optionsVersion"
                    ValueEditor="PickerEditor"
-                   ValueEditorFor="LedgerFilterFields.UsesPicker">
-        @if (ShowApply) {
-            <hr class="fbar-rule"/>
+                   ValueEditorFor="LedgerFilterFields.UsesPicker"/>
+    @if (ShowApply) {
+        <div class="mission-filter-bar-actions">
+            <hr class="mission-filter-bar-rule"/>
 
-            <button type="button" class="fbar-apply" disabled="@Applying" @onclick="ApplyAsync">Apply Filter</button>
+            <button type="button" class="mission-filter-bar-apply" disabled="@Applying" @onclick="ApplyAsync">Apply Filter</button>
             @if (Applying) {
                 <span class="filter-applying">
                     <img class="filter-applying-spinner" src="@ContentPaths.Asset("images/loading.gif")" alt=""/>
                     Applying filter...
                 </span>
             } else if (LastResultText is { Length: > 0 }) {
-                <div class="fbar-result">
+                <div class="mission-filter-bar-result">
                     @RenderResultText(LastResultText)
                 </div>
             }
-        }
-    </FilterBuilder>
+        </div>
+    }
 </div>
 
 @code {
@@ -121,7 +122,7 @@
         </span>
     };
 
-    private RenderFragment DropAdvancedFooter => @<label class="fbar-advanced">
+    private RenderFragment DropAdvancedFooter => @<label class="mission-filter-bar-advanced">
                                                      <input type="checkbox" class="ext-opt-check" checked="@AdvancedDrops" @onchange="OnAdvancedDropsToggled"/>
                                                      Advanced (family groupings)
                                                  </label>;

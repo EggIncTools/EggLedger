@@ -4,35 +4,35 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageVersion Include="bunit" Version="2.9.0" />
-    <PackageVersion Include="coverlet.collector" Version="6.0.4" />
-    <PackageVersion Include="EggIdentity.Admin" Version="290.0.0" />
-    <PackageVersion Include="EggIdentity.Auth" Version="290.0.0" />
-    <PackageVersion Include="EggIdentity.Bot" Version="290.0.0" />
-    <PackageVersion Include="EggIdentity.Brand" Version="290.0.0" />
-    <PackageVersion Include="EggIdentity.CodeStyle" Version="290.0.0" />
-    <PackageVersion Include="EggIdentity.Core" Version="290.0.0" />
-    <PackageVersion Include="EggIdentity.Data" Version="290.0.0" />
-    <PackageVersion Include="EggIdentity.Testing" Version="290.0.0" />
-    <PackageVersion Include="EggIdentity.UI" Version="290.0.0" />
-    <PackageVersion Include="EggIdentity.Web" Version="290.0.0" />
+    <PackageVersion Include="bunit" Version="2.15.2" />
+    <PackageVersion Include="coverlet.collector" Version="10.1.1" />
+    <PackageVersion Include="EggIdentity.Admin" Version="292.0.0" />
+    <PackageVersion Include="EggIdentity.Auth" Version="292.0.0" />
+    <PackageVersion Include="EggIdentity.Bot" Version="292.0.0" />
+    <PackageVersion Include="EggIdentity.Brand" Version="292.0.0" />
+    <PackageVersion Include="EggIdentity.CodeStyle" Version="292.0.0" />
+    <PackageVersion Include="EggIdentity.Core" Version="292.0.0" />
+    <PackageVersion Include="EggIdentity.Data" Version="292.0.0" />
+    <PackageVersion Include="EggIdentity.Testing" Version="292.0.0" />
+    <PackageVersion Include="EggIdentity.UI" Version="292.0.0" />
+    <PackageVersion Include="EggIdentity.Web" Version="292.0.0" />
     <PackageVersion Include="EggSharp.Api" Version="34.0.0" />
     <PackageVersion Include="EggSharp.Core" Version="34.0.0" />
     <PackageVersion Include="EggSharp.Ei.ProtobufNet" Version="34.0.0" />
     <PackageVersion Include="EggSharp.GameData" Version="34.0.0" />
     <PackageVersion Include="EggSharp.GameData.Assets" Version="34.0.0" />
     <PackageVersion Include="EggSharp.Protos" Version="34.0.0" />
-    <PackageVersion Include="Markdig" Version="0.41.0" />
-    <PackageVersion Include="Microsoft.AspNetCore.Components.Authorization" Version="11.0.0-rc.2.26504.105" />
-    <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="11.0.0-rc.2.26504.105" />
-    <PackageVersion Include="Microsoft.Data.Sqlite" Version="10.0.0" />
-    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
-    <PackageVersion Include="Npgsql" Version="10.0.3" />
+    <PackageVersion Include="Markdig" Version="1.6.0" />
+    <PackageVersion Include="Microsoft.AspNetCore.Components.Authorization" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Data.Sqlite" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageVersion Include="Npgsql" Version="11.0.0" />
     <PackageVersion Include="Photino.Blazor" Version="4.0.13" />
-    <PackageVersion Include="protobuf-net" Version="3.4.30" />
-    <PackageVersion Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.3" />
-    <PackageVersion Include="Xunit.SkippableFact" Version="1.5.23" />
+    <PackageVersion Include="protobuf-net" Version="3.4.51" />
+    <PackageVersion Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.5" />
+    <PackageVersion Include="Xunit.SkippableFact" Version="1.5.85" />
     <PackageVersion Include="xunit" Version="2.9.3" />
-    <PackageVersion Include="xunit.runner.visualstudio" Version="3.1.4" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
   </ItemGroup>
 </Project>

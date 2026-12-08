@@ -1,8 +1,8 @@
 using System.Globalization;
-using Ei;
 using EggIdentity.Canvas;
 using EggLedger.Domain.MissionPacking;
 using EggLedger.Domain.MissionQuery;
+using Ei;
 
 namespace EggLedger.Web.Missions.Model;
 

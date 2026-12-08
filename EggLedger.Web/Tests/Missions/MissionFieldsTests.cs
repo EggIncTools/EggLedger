@@ -1,9 +1,9 @@
-using Ei;
 using EggIdentity.Canvas;
 using EggLedger.Domain.MissionPacking;
 using EggLedger.Domain.MissionQuery;
 using EggLedger.Web.Missions;
 using EggLedger.Web.Missions.Model;
+using Ei;
 
 namespace EggLedger.Web.Tests.Missions;
 
